@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Mind-reader/static/css/main.5e74331e.css",
+    "main.js": "/Mind-reader/static/js/main.75be70da.js",
+    "static/js/453.31981c83.chunk.js": "/Mind-reader/static/js/453.31981c83.chunk.js",
+    "index.html": "/Mind-reader/index.html",
+    "main.5e74331e.css.map": "/Mind-reader/static/css/main.5e74331e.css.map",
+    "main.75be70da.js.map": "/Mind-reader/static/js/main.75be70da.js.map",
+    "453.31981c83.chunk.js.map": "/Mind-reader/static/js/453.31981c83.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5e74331e.css",
+    "static/js/main.75be70da.js"
+  ]
+}
